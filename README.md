@@ -1,4 +1,4 @@
-# Midterm2 (Android, Java) — Student/Course Management with SQLite
+# Midterm (Android, Java) — Student/Course Management with SQLite
 
 A Java-only Android app demonstrating multi-screen navigation, MVC-style structure, SQLite DAOs, many-to-many enrollments, CSV export, and settings with SharedPreferences.
 
@@ -19,7 +19,7 @@ A Java-only Android app demonstrating multi-screen navigation, MVC-style structu
 
 ## Architecture (MVC-ish)
 - activities/ — UI controllers (Activities)
-- model/ — POJOs: `Student`, `Course`, `Enrollment`
+- model/ —: `Student`, `Course`, `Enrollment`
 - dao/ — Data access with SQLite CRUD: `StudentDAO`, `CourseDAO`, `EnrollmentDAO`, `DatabaseHelper`
 - utils/ — Helpers: `CSVExporter`, `SharedPrefManager`
 
